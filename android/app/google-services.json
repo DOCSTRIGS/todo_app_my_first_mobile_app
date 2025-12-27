@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "309796614498",
+    "project_id": "todo-ventes-app",
+    "storage_bucket": "todo-ventes-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:309796614498:android:f66fa85b4c85875fa27c3b",
+        "android_client_info": {
+          "package_name": "com.example.todo_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSF0vc50BWr-8g82GmFOHKsnjBmKlMwa8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
